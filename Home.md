@@ -171,14 +171,14 @@ TS2600 series
 # ADVANTAGES
 
 Better image quality than 'pixma' backend (with an output image size of 2480x3507 pixels) Usable in Wi-fi.
-STATE
 
-Tested with sane 1.0.25, 1.0.27, 1.0.29 and 1.1.1
-In Platen, the backend recognizes CARD, L_L, L_P, 4X6_L, 4X6_P, HAGAKI_L, HAGAKI_P, 2L_L, 2L_P, A5, B5, A4 and LETTER formats.
-In ADF, the backend recognizes A4 and LETTER formats.
-The scan works in color or in gray map.
-The resolution option allow to have a 75, 150, 300 or 600 quality for the output.
-The source option allow to chose between Platen, ADF and ADF Duplex, i don't have a means of detection, so it depends on the hardware.
+# STATE
+> Tested with sane 1.0.25, 1.0.27, 1.0.29 and 1.1.1<br>
+> In Platen, the backend recognizes CARD, L_L, L_P, 4X6_L, 4X6_P, HAGAKI_L, HAGAKI_P, 2L_L, 2L_P, A5, B5, A4 and LETTER formats.<br>
+> In ADF, the backend recognizes A4 and LETTER formats.<br>
+> The scan works in color or in gray map.<br>
+> The resolution option allow to have a 75, 150, 300 or 600 quality for the output.<br>
+> The source option allow to chose between Platen, ADF and ADF Duplex, i don't have a means of detection, so it depends on the hardware.<br>
 
 
 # KNOWN PROBLEMS
@@ -288,14 +288,14 @@ firewall-cmd --permanent --zone=home --add-service=canon-scan
 ```
 
 ## Nota:
-> A way to list detected scanners is scanimage -L
-> To see firewall's rejected packages firewall-cmd --set-log-denied=all and then call journalctl -f
+> A way to list detected scanners is `scanimage -L`<br>
+> To see firewall's rejected packages firewall-cmd --set-log-denied=all and then call `journalctl -f`<br>
 > See https://firewalld.org/documentation/service/options.html
 
 # LICENSE
 Licence of scangearmp2 in : scangearmp2/README.md
 
 The following files are licensed under the terms of the GNU General Public License. (See the file scangearmp2/COPYING.) :
-> scangearmp2/src/sane
-> debian/patches/series
-> debian/source/format
+> scangearmp2/src/sane<br>
+> debian/patches/series<br>
+> debian/source/format<br>
