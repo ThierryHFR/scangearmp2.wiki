@@ -207,8 +207,9 @@ xUbuntu 22.04             x86_64, i386, aarch64
 
 # INSTALLATION
 ## For Arch Linux systems :
-
+```
 makepkg && sudo pacman -U scangearmp2-sane-*.tar.zst
+```
 
 ## For debian systems :
 ### Get sources :
